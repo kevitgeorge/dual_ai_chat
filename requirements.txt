@@ -1,0 +1,11 @@
+# Dual AI Chat 依赖
+# 全部使用 Python 3.9+ 标准库，无需 pip install
+#  - tkinter  : GUI（系统自带，macOS 预装 python.org 解释器包含）
+#  - urllib   : HTTP 请求
+#  - json     : 数据解析
+#  - ssl      : HTTPS
+#  - threading: 异步流式输出
+#  - queue    : 跨线程通信
+#
+# 打包为 .app 时如果使用 PyInstaller：
+#   pip install pyinstaller
